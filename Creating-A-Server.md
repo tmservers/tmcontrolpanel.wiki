@@ -96,7 +96,7 @@ For the identifier and secret follow the [Trackmania Client](Trackmania-Client) 
 
 <br><br>
 
-19. Every field should already be filled in. Otherwise check the Adding Server section. Click "Add Server".
+19. Every field should already be filled in. Otherwise check the [Adding Server](Adding-Server) section. Click "Add Server".
 
 <br>
 
