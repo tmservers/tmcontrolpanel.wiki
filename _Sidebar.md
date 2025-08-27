@@ -10,6 +10,7 @@
 
 ## 🛠️ Support
 * [Troubleshooting](Troubleshooting)
+* [Contact](Contact)
 
 ## 🔗 Resources
 * [Project Repository](https://github.com/MRegterschot/GoControlPanel)
