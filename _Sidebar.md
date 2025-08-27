@@ -1,4 +1,4 @@
-# GoControlPanel Wiki
+# 🎮 GoControlPanel Wiki
 
 * [Home](Home)
 
