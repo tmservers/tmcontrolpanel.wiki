@@ -12,4 +12,8 @@ Get started quickly with our step-by-step tutorials:
 - [Hetzner Tutorial](Hetzner-Tutorial) – Setup a Hetzner account and project.
 - [Trackmania Client](Trackmania-Client) – Create a Trackmania client.
 - [Add Server to a Club](Add-Server-To-A-Club) - Add your dedicated server to a club.
+
+
+## Support
 - [Troubleshooting](Troubleshooting) – Fix common issues.
+- [Contact](Contact) - Contact information.
