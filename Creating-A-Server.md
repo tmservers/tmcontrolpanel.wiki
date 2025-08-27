@@ -1,5 +1,3 @@
-# Creating a Server
-
 This guide will help you create your own server on GoControlPanel.
 
 ---
