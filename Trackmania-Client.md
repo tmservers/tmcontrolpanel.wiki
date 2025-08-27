@@ -16,7 +16,7 @@ This guide will help you create a client for Trackmania.
 
 <br><br>
 
-4. An identifier and the secret will be shown at the top of the page.
+4. An identifier and secret will be shown at the top of the page.
 <img width="950" height="450" alt="image(21)" src="https://github.com/user-attachments/assets/ad2b4959-7b2e-413d-a623-8c17c42c9598" />
 
 <br><br>
