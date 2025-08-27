@@ -41,4 +41,6 @@ This guide will help you create an account and project on Hetzner.
 
 8. A popup shows up with your newly created token. Make sure to click on it twice to copy the token to your clipboard. Make sure you have the token copied as it won’t be shown again after you close the popup.
 
+<br>
+
 9. You can now use this token on GoControlPanel by adding it to a Hetzner project.
