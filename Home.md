@@ -8,7 +8,7 @@ Here you'll find tutorials, guides, and resources to help you get the most out o
 ## Tutorials & Guides
 Get started quickly with our step-by-step tutorials:
 
-- [Creating a Server](Creating-A-Server-Tutorial) – Create your own Trackmania server.
+- [Creating a Server](Creating-A-Server) – Create your own Trackmania server.
 - [Hetzner Tutorial](Hetzner-Tutorial) – Setup a Hetzner account and project.
 - [Trackmania Client](Trackmania-Client) – Create a Trackmania client.
 - [Add Server to a Club](Add-Server-To-A-Club) - Add your dedicated server to a club.
