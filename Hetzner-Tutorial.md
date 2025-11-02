@@ -2,7 +2,8 @@ This guide will help you create an account and project on Hetzner.
 
 ---
 
-1. Create an account at https://accounts.hetzner.com/signUp.  
+1. Create an account on hetzner, use the following url to get €20 of free cloud credit. https://hetzner.cloud/?ref=5hxkIwWntGcj
+- **Click on the Sign Up button**
 - **Enter Your Details**: Provide your desired email address. Create a strong, secure password and enter it.  
 - **Initiate Registration**: Click "Sign Up" or "Register" to begin the process.  
 - **Activate Your Account**: Check your email inbox for a verification email from Hetzner.  
