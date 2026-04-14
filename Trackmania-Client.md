@@ -12,7 +12,7 @@ This guide will help you create a client for Trackmania.
 <br><br>
 
 3. Enter a name for your application. The redirect uris should include the url where your application will run + /api/auth/callback/nadeo. The rest of the fields can be filled with "-". After you filled in the fields click "Create".
-<img width="2538" height="1446" alt="afbeelding" src="https://github.com/user-attachments/assets/de06e952-0575-4389-a493-c066c167b9e7" />
+<img width="950" height="450" alt="afbeelding" src="https://github.com/user-attachments/assets/de06e952-0575-4389-a493-c066c167b9e7" />
 
 
 <br><br>
