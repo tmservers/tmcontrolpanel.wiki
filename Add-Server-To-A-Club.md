@@ -24,4 +24,4 @@ This guide will help you add your dedicated server to a club.
 
 <br><br>
 
-6. Your server is now added to your club. Open the room and check if you can join. If you can’t check out the [Troubleshooting](Troubleshooting) section.
+6. Your server is now added to your club. Open the room and check if you can join. If you can’t, check out the [Troubleshooting](Troubleshooting) section.
