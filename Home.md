@@ -1,6 +1,6 @@
-# GoControlPanel Wiki
+# TMControlPanel Wiki
 
-Welcome to the official **GoControlPanel Wiki** 🎉  
+Welcome to the official **TMControlPanel Wiki** 🎉  
 Here you'll find tutorials, guides, and resources to help you get the most out of the application.
 
 ---
