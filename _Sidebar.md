@@ -1,4 +1,4 @@
-# 📘 GoControlPanel Wiki
+# 📘 TMControlPanel Wiki
 
 * [Home](Home)
 
