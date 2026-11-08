@@ -13,5 +13,5 @@
 * [Contact](Contact)
 
 ## 🔗 Resources
-* [Project Repository](https://github.com/MRegterschot/GoControlPanel)
-* [Issues & Bug Reports](https://github.com/MRegterschot/GoControlPanel/issues)
+* [Project Repository](https://github.com/tmservers/tmcontrolpanel)
+* [Issues & Bug Reports](https://github.com/tmservers/tmcontrolpanel/issues)
